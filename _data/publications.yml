@@ -1,0 +1,18 @@
+main:
+  - title: "BiPer: Binary Neural Networks Using a Periodic Function"
+    authors: <strong>Edwin Vargas</strong>, Claudia V. Correa, Carlos Hinojosa, Henry Arguello
+    conference_short: CVPR
+    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2024.
+    pdf: https://openaccess.thecvf.com/content/CVPR2024/papers/Vargas_Biper_Binary_Neural_Networks_using_a_Periodic_Function_CVPR_2024_paper.pdf
+
+  - title: Dual-Blind Deconvolution for Overlaid Radar-Communications Systems
+    authors: <strong>Edwin Vargas</strong>, Kumar Vijay Mishra, Roman Jacome, Brian M. Sadler, Henry Arguello
+    conference_short: JSAIT
+    conference: IEEE Journal on Selected Areas in Information Theory <strong>(JSAIT)</strong>, vol. 4, 2023.
+    pdf: https://ieeexplore.ieee.org/document/10123351
+
+  - title: "Time-Multiplexed Coded Aperture Imaging: Learned Coded Aperture and Pixel Exposures for Compressive Imaging Systems"
+    authors: <strong>Edwin Vargas</strong>, Julien N. P. Martel, Gordon Wetzstein, Henry Arguello
+    conference_short: ICCV
+    conference: IEEE/CVF International Conference on Computer Vision <strong>(ICCV)</strong>, 2021.
+    pdf: https://openaccess.thecvf.com/content/ICCV2021/papers/Vargas_Time-Multiplexed_Coded_Aperture_Imaging_Learned_Coded_Aperture_and_Pixel_Exposures_ICCV_2021_paper.pdf
