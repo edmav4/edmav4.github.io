@@ -220,8 +220,19 @@ blockquote {
         margin-top: 5px;
         margin-left: 5px;
         margin-bottom: 5px;
-        object-fit: cover;
+        object-fit: contain;
+        background: #fff;
+        padding: 4px;
+        box-sizing: border-box;
       }
     }
   }
+}
+
+// Highlighted publication (set `highlight: true` in _data/publications.yml)
+.publications .pub-row.pub-highlight {
+  background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 6px;
+  padding: 14px 10px 14px 0;
 }

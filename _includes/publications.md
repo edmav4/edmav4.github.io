@@ -6,7 +6,7 @@
 {% for link in site.data.publications.main %}
 
 <li>
-<div class="pub-row">
+<div class="pub-row{% if link.highlight %} pub-highlight{% endif %}">
   <div class="col-sm-3 abbr{% unless link.image %} no-teaser{% endunless %}">
     {% if link.image %}
     <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" alt="{{ link.title | strip_html | escape }}" loading="lazy">
