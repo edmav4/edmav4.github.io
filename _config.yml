@@ -19,7 +19,7 @@ linkedin: https://www.linkedin.com/in/edwin-vargas-80ab7873
 # Images
 avatar: ./assets/img/EdwinVargas_photo.png
 favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+favicon_dark: ./assets/img/favicon.png
 
 # Footnote "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
